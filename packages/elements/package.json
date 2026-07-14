@@ -14,7 +14,7 @@
   "dependencies": {
     "@radix-ui/react-use-controllable-state": "^1.2.2",
     "@repo/shadcn-ui": "workspace:*",
-    "@xyflow/react": "^12.9.2",
+    "@xyflow/react": "^12.11.2",
     "ai": "^5.0.89",
     "class-variance-authority": "^0.7.1",
     "lucide-react": "^0.552.0",
