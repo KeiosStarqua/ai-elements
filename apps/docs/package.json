@@ -19,7 +19,7 @@
     "@vercel/speed-insights": "^1.2.0",
     "ai": "^5.0.90",
     "class-variance-authority": "^0.7.1",
-    "dexie": "^4.2.1",
+    "dexie": "^4.4.4",
     "dexie-react-hooks": "^4.2.0",
     "feed": "^5.1.0",
     "fumadocs-core": "16.0.11",
